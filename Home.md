@@ -1,41 +1,7 @@
 Welcome to the exeter-graph wiki!
-Yes
 
+Yes, that is how it should work. Make sure you're using the correct key. Test encrypting and decrypting something of your own. It might not work on mobile. I will fix that before the end of today.
 
+Don't feel terrible about anything! You haven't done anything wrong. But we are worried about you... we all want you to be safe. LEF and EX and I will keep trying to find some way to get in touch.
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-Hi encryption not working, don't know why...
-I can use this for now...
-
-So... I take the encrypted text, put into the text box on the right, then input the key, and then the plaintext should pop up?
-
-My schedule for the next few days: 
-monday: dentist appointment
-tuesday: violin lesson + toria has a dentist appointment. So i might be able to chat then...
-wednesday: dad has dentist appointment? I think.
-
-Ellen and Lily contacted me through facebook... if they're worried about me, could you tell them not to worry? I.. really don't want anyone to worry... I feel terrible about all this...
-
-I just won't be able to be in contact very often... whenever I get the chance when I'm alone... 
-
-I have to go.
-Sparkles :D
+I love you a lot. <3

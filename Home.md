@@ -1,3 +1,3 @@
 Welcome to the exeter-graph wiki!
 
-Key is plural, all lower-case.
+Mhmm, but everything is still considered "malformed utf-8 data"...

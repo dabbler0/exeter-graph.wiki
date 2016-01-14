@@ -1,3 +1,3 @@
 Welcome to the exeter-graph wiki!
 
-Mhmm, but everything is still considered "malformed utf-8 data"...
+Hi, Grace, if you're reading this, please please leave me a message. I love you, and I can't tell if you're acting under duress.
